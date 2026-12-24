@@ -45,3 +45,53 @@ INSERT INTO courses (titre, description_courte, formateur, niveau, langue, duree
 ('Anglais Technique pour Développeurs', 'Vocabulaire IT, lecture de documentation et entretiens.', 'Sarah Jenkins', 'intermediaire', 'en', 20.0, 190.00, 4.9, 1760, 'publie', '2026-07-18', 6),
 ('Français Professionnel et Communication', 'Rédiger des emails et réussir ses présentations.', 'Claire Dupont', 'debutant', 'fr', 15.0, 130.00, 4.6, 920, 'publie', '2026-10-01', 6),
 ('Anglais des Affaires (Business English)', 'Négociation et réunions internationales.', 'Sarah Jenkins', 'avance', 'en', 22.0, 260.00, NULL, 0, 'brouillon', NULL, 6);
+
+
+
+
+
+INSERT INTO users (name, email, password, role) VALUES
+('Admin SkillNest', 'admin@skillnest.ma', '<HASH_ICI>', 'admin');
+
+INSERT INTO users (name, email, password) VALUES
+('Youssef Amrani',  'youssef@skillnest.ma', '<HASH_ICI>'),
+('Salma Benali',    'salma@skillnest.ma',   '<HASH_ICI>'),
+('Omar Tazi',       'omar@skillnest.ma',    '<HASH_ICI>'),
+('Khadija Idrissi', 'khadija@skillnest.ma', '<HASH_ICI>'),
+('Amine Fassi',     'amine@skillnest.ma',   '<HASH_ICI>'),
+('Nadia Berrada',   'nadia@skillnest.ma',   '<HASH_ICI>'),
+('Hamza Lahlou',    'hamza@skillnest.ma',   '<HASH_ICI>'),
+('Meryem Chraibi',  'meryem@skillnest.ma',  '<HASH_ICI>');
+
+INSERT INTO lessons (course_id, title, position, duration_minutes) VALUES
+(1, 'Introduction et objectifs',        1, 15),
+(1, 'Concepts de base',                 2, 25),
+(1, 'Mini-projet pratique',             3, 40),
+(2, 'Installation de l environnement',  1, 10),
+(2, 'Premiers exercices guidés',        2, 30),
+(2, 'Bonnes pratiques',                 3, 20),
+
+(3, 'Présentation du module',           1, 12),
+(3, 'Mise en pratique',                 2, 35),
+(3, 'Correction et bilan',              3, 18),
+(4, 'Découverte des outils',            1, 15),
+(4, 'Atelier étape par étape',          2, 45),
+(4, 'Aller plus loin',                  3, 25),
+
+(5, 'Les fondamentaux',                 1, 20),
+(5, 'Cas concret en entreprise',        2, 30),
+(5, 'Quiz et récapitulation',           3, 15),
+
+(6, 'Préparation du projet',            1, 15),
+(6, 'Développement de la fonctionnalité', 2, 50),
+(6, 'Tests et déploiement',             3, 20);
+
+INSERT INTO enrollments (user_id, course_id, progress) VALUES
+(2, 1, 100), (2, 2, 60),  (2, 3, 20),  (2, 6, 10),
+(3, 1, 80),  (3, 2, 40),  (3, 5, 10),
+(4, 1, 50),  (4, 3, 100), (4, 6, 30),
+(5, 2, 75),  (5, 4, 25),  (5, 5, 0),
+(6, 1, 100), (6, 4, 50),  (6, 3, 25),
+(7, 2, 30),  (7, 3, 15),
+(8, 5, 90),
+(9, 1, 40); 
